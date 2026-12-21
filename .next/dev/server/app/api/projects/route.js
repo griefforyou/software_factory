@@ -1,0 +1,13 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/projects/route.js")
+R.c("server/chunks/205-_next_1b0k-fspn-ok5._.js")
+R.c("server/chunks/0fbg_drizzle-orm_0ki29ge4vcwva._.js")
+R.c("server/chunks/0ab9_openai_internal_13_c8fatehdjc._.js")
+R.c("server/chunks/0ab9_openai_resources_0u2s8_un7qmi1._.js")
+R.c("server/chunks/0ab9_openai_lib_1b5jn0s3kus6s._.js")
+R.c("server/chunks/0ab9_openai_client_mjs_16tfhkrrvb7zn._.js")
+R.c("server/chunks/0ab9_openai_1y8nyl36wsvah._.js")
+R.c("server/chunks/[externals]_pg_0k9ahtr9t5p_7._.js")
+R.c("server/chunks/[root-of-the-server]__1xlq1lj7v33f_._.js")
+R.c("server/chunks/_next-internal_server_app_api_projects_route_actions_0h5ne2fr_h1tq.js")
+R.m("[project]/node_modules/.pnpm/next@16.4.6_@babel+core@7.2_730980a58813ed836fdb2c1ec0aee50f/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/projects/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/.pnpm/next@16.4.6_@babel+core@7.2_730980a58813ed836fdb2c1ec0aee50f/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/projects/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

@@ -1,0 +1,2 @@
+export const roles=[['产品经理','需求分析与管理','需求分析'],['架构师','技术选型与设计','架构设计'],['UI 设计师','界面与交互设计','UI 设计'],['前端工程师','前端页面开发','前端开发'],['后端工程师','接口与业务实现','后端开发'],['测试工程师','自动化质量验证','自动测试'],['代码审查员','代码审查与提交','提交审核'],['运维工程师','CI/CD 自动部署','自动部署']];
+export type Project={id:string,name:string,req:string,arch:string,base:string,files:Record<string,string>,logs:string[],status:string,version:number,hash:string,ai:boolean,error:string,changes:string[],created:string};

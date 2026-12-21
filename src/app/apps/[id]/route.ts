@@ -1,0 +1,2 @@
+import {NextRequest} from 'next/server';import {deployment} from '../deployed';
+export async function GET(r:NextRequest,{params}:{params:Promise<{id:string}>}){const p=await deployment(r,(await params).id);if(!p)return new Response('当前工作区无可用部署',{status:404});return new Response(p.files['index.html'],{headers:{'Content-Type':'text/html;charset=utf-8','Content-Security-Policy':"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'"}})}
